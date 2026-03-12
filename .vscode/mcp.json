@@ -1,0 +1,11 @@
+{
+  "servers": {
+    "daisyui": {
+      "type": "stdio",
+      "command": "G:/mcp/daisyui-mcp/venv/Scripts/python.exe",
+      "args": [
+        "G:/mcp/daisyui-mcp/mcp_server.py"
+      ]
+    }
+  }
+}

@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+@plugin "daisyui";
+
+@plugin "daisyui/theme" {
+  name: "senseofjewels";
+  default: true;
+  color-scheme: light;
+
+  --color-base-100: oklch(100% 0 0);
+  --color-base-200: oklch(95.71% 0.0187 83.1);
+  --color-base-300: oklch(91.47% 0.0575 94.3);
+  --color-base-content: oklch(36.51% 0.0647 47.1);
+
+  --color-primary: oklch(56.09% 0.1051 48.1);
+  --color-primary-content: oklch(98.29% 0.0109 63.2);
+
+  --color-secondary: oklch(70.10% 0.0854 56.2);
+  --color-secondary-content: oklch(29.34% 0.0483 45.3);
+
+  --color-accent: oklch(50.02% 0.0918 48.8);
+  --color-accent-content: oklch(98.29% 0.0109 63.2);
+
+  --color-neutral: oklch(34.99% 0.0543 45.0);
+  --color-neutral-content: oklch(94.78% 0.0271 78.2);
+
+  --color-info: oklch(55.56% 0.0844 238.4);
+  --color-info-content: oklch(98.47% 0.0084 236.8);
+
+  --color-success: oklch(60.15% 0.0872 147.3);
+  --color-success-content: oklch(99.03% 0.0172 140.3);
+
+  --color-warning: oklch(62.46% 0.1139 70.0);
+  --color-warning-content: oklch(97.94% 0.0168 76.1);
+
+  --color-error: oklch(54.71% 0.1403 28.4);
+  --color-error-content: oklch(97.76% 0.0108 23.9);
+
+  --radius-selector: 0.75rem;
+  --radius-field: 0.5rem;
+  --radius-box: 1rem;
+
+  --size-selector: 0.25rem;
+  --size-field: 0.25rem;
+
+  --border: 1px;
+  --depth: 1;
+  --noise: 0;
+}
